@@ -4,7 +4,7 @@
 % architecture.  The fidelity level of the electrical system, including the
 % generator, motor, and battery can be configured.
 % 
-% Copyright 2025 The MathWorks, Inc.
+% Copyright 2025-2026 The MathWorks, Inc.
 
 %% Model
 
